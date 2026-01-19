@@ -7,9 +7,9 @@ struct ScreenSize {
 };
 
 namespace Terminal {
-    void clear();
     void hideCursor();
     void showCursor();
+    void resetCursor();
     ScreenSize getScreenSize();
 }
 

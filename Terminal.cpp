@@ -2,20 +2,19 @@
 #include <iostream>
 #include <sys/ioctl.h>
 #include <unistd.h>
-
+using namespace std;
 
 namespace Terminal {
-
-    void clear() {
-        std::cout << "\033[2J\033[H";
-    }
-
     void hideCursor() {
-        std::cout << "\033[?25l";
+        cout << "\033[?25l";
     }
 
     void showCursor() {
-        std::cout << "\033[?25h";
+        cout << "\033[?25h";
+    }
+
+    void resetCursor() {
+        cout << "\033[H";
     }
 
     ScreenSize getScreenSize() {
